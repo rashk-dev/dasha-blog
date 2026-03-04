@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Small Space Organization Ideas That Actually Work (Stylish + Practical)</title>
+<meta name="description" content="Discover small space organization ideas that genuinely work — vertical storage, hidden storage, and multi-functional decor to make any small home feel calm and beautiful.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+  /* ── RESET & BASE ─────────────────────────────────────────── */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --brand:   #3D2B1F;
+    --accent:  #B5651D;
+    --mid:     #7A5C45;
+    --light:   #FAF6F2;
+    --cream:   #FEF3E2;
+    --border:  #E8D8C8;
+    --text:    #3a3a3a;
+    --muted:   #888;
+    --star:    #F5A623;
+    --btn-bg:  #E8A030;
+    --btn-hover: #cf8a22;
+    --max:     760px;
+  }
+
+  body {
+    font-family: 'Lato', sans-serif;
+    font-size: 17px;
+    line-height: 1.8;
+    color: var(--text);
+    background: #fff;
+  }
+
+  /* ── WRAPPER ──────────────────────────────────────────────── */
+  .post-wrap {
+    max-width: var(--max);
+    margin: 0 auto;
+    padding: 40px 24px 80px;
+  }
+
+  /* ── HEADER ───────────────────────────────────────────────── */
+  .post-header {
+    text-align: center;
+    margin-bottom: 36px;
+  }
+
+  .post-category {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 14px;
+  }
+
+  .post-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(28px, 5vw, 42px);
+    font-weight: 700;
+    color: var(--brand);
+    line-height: 1.25;
+    margin-bottom: 12px;
+  }
+
+  .post-subtitle {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 18px;
+    color: var(--mid);
+    margin-bottom: 20px;
+  }
+
+  .post-meta {
+    font-size: 13px;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .post-meta span { display: flex; align-items: center; gap: 5px; }
+
+  /* ── HERO IMAGE ───────────────────────────────────────────── */
+  .hero-img {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 36px;
+    display: block;
+    object-fit: cover;
+    max-height: 480px;
+  }
+
+  /* ── PROSE ────────────────────────────────────────────────── */
+  p {
+    margin-bottom: 18px;
+  }
+
+  a {
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  a:hover { color: var(--brand); }
+
+  /* ── HEADINGS ─────────────────────────────────────────────── */
+  h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--brand);
+    margin: 56px 0 16px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--border);
+  }
+
+  h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--mid);
+    margin: 36px 0 12px;
+  }
+
+  /* ── SECTION IMAGE ────────────────────────────────────────── */
+  .section-img {
+    width: 100%;
+    border-radius: 10px;
+    margin: 20px 0 24px;
+    display: block;
+    object-fit: cover;
+    max-height: 420px;
+  }
+
+  /* ── TIP BOX ──────────────────────────────────────────────── */
+  .tip-box {
+    background: var(--cream);
+    border-left: 4px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    padding: 16px 20px;
+    margin: 24px 0;
+    font-style: italic;
+    color: var(--mid);
+    font-size: 15.5px;
+  }
+
+  .tip-box strong { color: var(--accent); font-style: normal; }
+
+  /* ── DIVIDER ──────────────────────────────────────────────── */
+  .divider {
+    text-align: center;
+    color: var(--border);
+    font-size: 22px;
+    letter-spacing: 8px;
+    margin: 48px 0;
+  }
+
+  /* ── BLOCKQUOTE / CALLOUT LINK ────────────────────────────── */
+  .callout-link {
+    background: var(--light);
+    border-radius: 8px;
+    padding: 14px 20px;
+    margin: 24px 0;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--brand);
+    border-left: 4px solid var(--brand);
+  }
+
+  .callout-link a { color: var(--accent); }
+
+  /* ── PRODUCT CARD ─────────────────────────────────────────── */
+  .product-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    margin: 28px 0;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    transition: box-shadow 0.2s ease;
+  }
+
+  .product-card:hover {
+    box-shadow: 0 6px 24px rgba(0,0,0,0.12);
+  }
+
+  .product-card-inner {
+    display: flex;
+    align-items: flex-start;
+    gap: 0;
+  }
+
+  .product-card-img {
+    width: 200px;
+    min-width: 200px;
+    height: 200px;
+    object-fit: cover;
+    object-position: center;
+    flex-shrink: 0;
+    background: var(--light);
+    display: block;
+  }
+
+  .product-card-img-placeholder {
+    width: 200px;
+    min-width: 200px;
+    height: 200px;
+    flex-shrink: 0;
+    background: var(--light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--border);
+    font-size: 13px;
+    text-align: center;
+    padding: 12px;
+  }
+
+  .product-card-body {
+    padding: 22px 24px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .product-card-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--brand);
+    line-height: 1.3;
+  }
+
+  .product-card-stars {
+    color: var(--star);
+    font-size: 15px;
+    letter-spacing: 1px;
+  }
+
+  .product-card-stars span {
+    color: var(--muted);
+    font-size: 13px;
+    margin-left: 4px;
+    font-family: 'Lato', sans-serif;
+  }
+
+  .product-card-desc {
+    font-size: 14.5px;
+    color: var(--text);
+    line-height: 1.6;
+    flex: 1;
+  }
+
+  .btn-shop {
+    display: inline-block;
+    background: var(--btn-bg);
+    color: #fff !important;
+    font-weight: 700;
+    font-size: 14px;
+    text-decoration: none !important;
+    padding: 11px 22px;
+    border-radius: 6px;
+    margin-top: 6px;
+    align-self: flex-start;
+    transition: background 0.2s ease, transform 0.15s ease;
+    letter-spacing: 0.3px;
+  }
+
+  .btn-shop:hover {
+    background: var(--btn-hover);
+    transform: translateY(-1px);
+    color: #fff !important;
+  }
+
+  /* ── PRODUCT GRID (2-up) ──────────────────────────────────── */
+  .product-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin: 28px 0;
+  }
+
+  .product-grid .product-card { margin: 0; }
+  .product-grid .product-card-inner { flex-direction: column; }
+  .product-grid .product-card-img,
+  .product-grid .product-card-img-placeholder {
+    width: 100%;
+    min-width: unset;
+    height: 220px;
+    object-position: center;
+  }
+
+  /* ── MISSING PRODUCTS ─────────────────────────────────────── */
+  .shop-note {
+    background: var(--light);
+    border: 1px dashed var(--border);
+    border-radius: 10px;
+    padding: 24px 28px;
+    margin: 40px 0;
+  }
+
+  .shop-note h3 { margin-top: 0; }
+
+  .shop-note ul {
+    padding-left: 22px;
+    margin-top: 10px;
+  }
+
+  .shop-note ul li {
+    margin-bottom: 8px;
+    font-size: 15px;
+    color: var(--text);
+  }
+
+  /* ── FINAL SAVE BOX ───────────────────────────────────────── */
+  .save-box {
+    text-align: center;
+    background: var(--cream);
+    border-radius: 12px;
+    padding: 32px 28px;
+    margin: 56px 0 0;
+  }
+
+  .save-box p {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 18px;
+    color: var(--mid);
+    margin-bottom: 0;
+  }
+
+  /* ── SEO NOTES ────────────────────────────────────────────── */
+  .seo-notes {
+    background: #f5f5f5;
+    border-radius: 8px;
+    padding: 20px 24px;
+    margin-top: 60px;
+    font-size: 13px;
+    color: #aaa;
+    line-height: 1.9;
+  }
+
+  .seo-notes strong { color: #999; }
+
+  /* ── RESPONSIVE ───────────────────────────────────────────── */
+  @media (max-width: 600px) {
+    .product-card-inner { flex-direction: column; }
+    .product-card-img,
+    .product-card-img-placeholder {
+      width: 100%;
+      min-width: unset;
+      height: 240px;
+      object-position: center;
+    }
+    .product-grid { grid-template-columns: 1fr; }
+    h2 { font-size: 22px; }
+    h3 { font-size: 18px; }
+  }
+</style>
+</head>
+<body>
+<article class="post-wrap">
+
+  <!-- ── HEADER ──────────────────────────────────────────────── -->
+  <header class="post-header">
+    <span class="post-category">Home Organization</span>
+    <h1 class="post-title">Small Space Organization Ideas That Actually Work</h1>
+    <p class="post-subtitle">Stylish + Practical Solutions for Every Room</p>
+    <div class="post-meta">
+      <span>📅 February 2026</span>
+      <span>·</span>
+      <span>🏷 Small Space Organization · Storage Ideas · Home Decor</span>
+    </div>
+  </header>
+
+  <!-- ── HERO IMAGE ───────────────────────────────────────────── -->
+  <img
+    class="hero-img"
+    src="https://res.cloudinary.com/dflpljtxo/image/upload/v1772610498/Images_bny3u8.png"
+    alt="small space organization ideas - calm, organized living room with natural textures"
+    loading="eager"
+  />
+
+  <!-- ── INTRO ─────────────────────────────────────────────────── -->
+  <p>I used to walk into my kitchen and feel my shoulders tense up the second I saw the counters. Stuff everywhere. A fruit bowl buried under mail. Spice jars lined up three rows deep with no system at all. And the entryway? Don't even get me started — shoes piled by the door, bags hanging off one hook, coats draped over the banister.</p>
+
+  <p>Living in a small space doesn't mean you have to live in chaos. I learned that the hard way. The turning point wasn't finding more storage — it was rethinking how I used the space I already had.</p>
+
+  <p>In this post, I'm sharing the small space organization ideas that genuinely changed how my home feels. Not the kind that look great in a magazine and fall apart in real life — the kind that actually stick. I'll also share the specific products that helped me get there, so you can do the same without spending hours searching.</p>
+
+  <div class="tip-box">
+    <strong>Quick guide:</strong> This post covers three big areas — vertical storage, hidden storage, and multi-functional decor. Each one builds on the last. Together, they transform a small home completely.
+  </div>
+
+  <div class="divider">✦ &nbsp; ✦ &nbsp; ✦</div>
+
+  <!-- ══════════════════════════════════════════════════════════ -->
+  <!-- SECTION 1: VERTICAL STORAGE                               -->
+  <!-- ══════════════════════════════════════════════════════════ -->
+  <h2>Section 1: Vertical Storage — Think Up, Not Out</h2>
+
+  <img
+    class="section-img"
+    src="https://res.cloudinary.com/dflpljtxo/image/upload/v1772617284/2_l3uj3y.png"
+    alt="small space organization - vertical wall storage with hooks and shelves in entryway"
+    loading="lazy"
+  />
+
+  <p>The biggest mistake I made in my small apartment was ignoring my walls. I was so focused on what went on the floor that I missed all that vertical space just waiting to be used. Once I started thinking upward, everything shifted.</p>
+
+  <!-- ── 1. Wall Hooks ────────────────────────────────────────── -->
+  <h3>1. Wall Hooks That Work Harder Than You'd Expect</h3>
+
+  <p>I added a row of hooks near my front door and it was one of the best decisions I've made for my home. Bags, coats, keys, even a small basket for sunglasses — everything has a spot now. The entryway went from chaotic to calm in about 20 minutes.</p>
+
+  <p>The trick is choosing hooks that look intentional. When they blend into your decor, they stop feeling like a storage hack and start feeling like a design choice. One of the easiest wins I found was using adhesive wall hooks — no drilling, no damage to walls, and they hold up surprisingly well. I use them in the bathroom too, for towels and robes, which frees up so much counter space.</p>
+
+  <div class="product-card">
+    <div class="product-card-inner">
+      <img
+        class="product-card-img"
+        src="https://i.ibb.co/XMggmMG/image.jpg"
+        alt="self adhesive wall hooks for small space entryway organization"
+        loading="lazy"
+        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+      />
+      <div class="product-card-img-placeholder" style="display:none;">📸 Product Image</div>
+      <div class="product-card-body">
+        <div class="product-card-name">Self Adhesive Wall Hooks (10 Pairs)</div>
+        <div class="product-card-stars">★★★★★ <span>5★</span></div>
+        <p class="product-card-desc">No-drill adhesive hooks that hold towels, bags, coats, and accessories. Perfect for entryways, bathrooms, and bedrooms without any wall damage.</p>
+        <a class="btn-shop" href="https://www.that-organized-home.com/products/self-adhesive-wall-hooks-10-pairs" target="_blank" rel="noopener">Get it on That Organized Home</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="tip-box">
+    <strong>Tip:</strong> Group your hooks at the same height in a clean row — it looks built-in, not like an afterthought. In a bathroom, stagger heights slightly if you have kids so everyone has their own hook.
+  </div>
+
+  <!-- ── 2. Clothes Rack ──────────────────────────────────────── -->
+  <h3>2. A Clothes Rack as a Bedroom Feature</h3>
+
+  <img
+    class="section-img"
+    src="https://res.cloudinary.com/dflpljtxo/image/upload/v1772617390/3_tks6zj.png"
+    alt="small bedroom organization - portable clothes rack styled with capsule wardrobe"
+    loading="lazy"
+  />
+
+  <p>If your wardrobe is overflowing or you don't have enough closet space, a freestanding clothes rack can be a real lifesaver. I used to think they looked messy — until I styled mine with a few deliberate outfit choices, a bag, and a scarf draped over the end. It became one of my favorite corners of the room.</p>
+
+  <div class="product-card">
+    <div class="product-card-inner">
+      <img
+        class="product-card-img"
+        src="https://i.ibb.co/JjcYMXWg/image.jpg"
+        alt="space saving portable clothes hanger rack for small bedroom"
+        loading="lazy"
+        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+      />
+      <div class="product-card-img-placeholder" style="display:none;">📸 Product Image</div>
+      <div class="product-card-body">
+        <div class="product-card-name">Space Saving Portable Clothes Hanger Rack</div>
+        <div class="product-card-stars">★★★★★ <span>5★</span></div>
+        <p class="product-card-desc">Slim, foldable clothes rack that tucks into any corner. Sturdy enough to hold a full week of clothes and stylish enough to leave on display.</p>
+        <a class="btn-shop" href="https://www.that-organized-home.com/products/space-saving-portable-clothes-hanger-rack" target="_blank" rel="noopener">Get it on That Organized Home</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── 3. Spice Rack ───────────────────────────────────────── -->
+  <h3>3. A Bamboo Spice Rack That Transforms Your Kitchen Counter</h3>
+
+  <img
+    class="section-img"
+    src="https://res.cloudinary.com/dflpljtxo/image/upload/v1772617442/4_hwtweh.png"
+    alt="kitchen organization ideas - bamboo spice rack freeing up counter space"
+    loading="lazy"
+  /> And in a small kitchen, one cluttered counter makes the whole room feel unmanageable. Going vertical — even just a little — makes a surprising difference.</p>
+
+  <p>I switched to a bamboo spice rack and it cleared a huge amount of counter space immediately. Everything I reach for daily is now visible and within arm's reach — no more digging through a cabinet and knocking three things over to find the paprika.</p>
+
+  <div class="product-card">
+    <div class="product-card-inner">
+      <img
+        class="product-card-img"
+        src="https://i.ibb.co/Zz7BCqN3/image.jpg"
+        alt="4 tier bamboo spice rack for kitchen counter organization"
+        loading="lazy"
+        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+      />
+      <div class="product-card-img-placeholder" style="display:none;">📸 Product Image</div>
+      <div class="product-card-body">
+        <div class="product-card-name">4 Tier Bamboo Spice Rack</div>
+        <div class="product-card-stars">★★★★★ <span>5★</span></div>
+        <p class="product-card-desc">A beautiful bamboo spice rack that makes every spice visible, accessible, and stylish — freeing up precious counter space in small kitchens.</p>
+        <a class="btn-shop" href="https://www.that-organized-home.com/products/4-tier-bamboo-spice-rack" target="_blank" rel="noopener">Get it on That Organized Home</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="tip-box">
+    <strong>Tip:</strong> Place your spice rack near the stove, not the sink. Heat from cooking is fine — water splashing on wooden bases causes warping and swelling over time.
+  </div>
+
+  <div class="divider">✦ &nbsp; ✦ &nbsp; ✦</div>
+
+  <!-- ══════════════════════════════════════════════════════════ -->
+  <!-- SECTION 2: HIDDEN STORAGE                                 -->
+  <!-- ══════════════════════════════════════════════════════════ -->
+  <h2>Section 2: Hidden Storage — Use the Space You Already Have</h2>
+
+  <img
+    class="section-img"
+    src="https://res.cloudinary.com/dflpljtxo/image/upload/v1772617484/5_megsdw.png"
+    alt="small apartment storage ideas - hidden drawer organization with dividers"
+    loading="lazy"
+  />
+
+  <p>Hidden storage is all about using what's already there — under beds, inside drawers, behind doors. Once you start looking at your space this way, you realize there's so much room you weren't using.</p>
+
+  <!-- ── 4. Drawer Dividers ───────────────────────────────────── -->
+  <h3>4. Transform Your Drawers Into Organized Systems</h3>
+
+  <p>I'll be honest — my kitchen and bedroom drawers were embarrassing. Everything got thrown in. Finding anything meant pulling the whole drawer out and rummaging. It took me way too long to realize the solution was simple: dividers.</p>
+
+  <p>I use an expandable drawer divider in my kitchen and bathroom, and an adjustable honeycomb organizer in my bedroom for socks and accessories. Both completely changed how those spaces feel — and how quickly I can find things.</p>
+
+  <div class="product-grid">
+    <div class="product-card">
+      <div class="product-card-inner">
+        <img
+          class="product-card-img"
+          src="https://i.ibb.co/PvFB0QdQ/image.jpg"
+          alt="space saving expandable drawer divider for kitchen bathroom bedroom"
+          loading="lazy"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+        />
+        <div class="product-card-img-placeholder" style="display:none;">📸 Product Image</div>
+        <div class="product-card-body">
+          <div class="product-card-name">Space Saving Expandable Drawer Divider</div>
+          <div class="product-card-stars">★★★★★ <span>5★</span></div>
+          <p class="product-card-desc">Adjusts to fit almost any drawer width. A must-have for kitchen, bathroom, and office drawers.</p>
+          <a class="btn-shop" href="https://www.that-organized-home.com/products/space-saving-expandable-drawer-divider" target="_blank" rel="noopener">Get it on That Organized Home</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <div class="product-card-inner">
+        <img
+          class="product-card-img"
+          src="https://i.ibb.co/1Jzmr6P8/image.jpg"
+          alt="adjustable honeycomb drawer organizer for bedroom socks accessories"
+          loading="lazy"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+        />
+        <div class="product-card-img-placeholder" style="display:none;">📸 Product Image</div>
+        <div class="product-card-body">
+          <div class="product-card-name">Adjustable Honeycomb Drawer Organizer</div>
+          <div class="product-card-stars">★★★★★ <span>5★</span></div>
+          <p class="product-card-desc">Flexible honeycomb cells that keep socks, accessories, and small items neatly separated and visible.</p>
+          <a class="btn-shop" href="https://www.that-organized-home.com/products/adjustable-drawer-honeycomb-organizer" target="_blank" rel="noopener">Get it on That Organized Home</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── 5. Glass Jars ───────────────────────────────────────── -->
+  <h3>5. A Pantry That Looks as Good as It Works</h3>
+
+  <img
+    class="section-img"
+    src="https://res.cloudinary.com/dflpljtxo/image/upload/v1772617653/6_j3mfug.png"
+    alt="pantry organization with glass storage jars and bamboo lids - aesthetic kitchen storage"
+    loading="lazy"
+  />
+
+  <p>One of my favorite organization upgrades ever was decanting dry goods into proper storage containers. Rice, pasta, oats, lentils — everything in mismatched bags used to take up so much room and always seemed half-open and spilling. Once they went into matching glass jars, my pantry shelf looked completely different.</p>
+
+  <p>And it's not just aesthetics. Knowing exactly what you have — and how much of it — means less food waste and less duplicate buying at the supermarket.</p>
+
+  <div class="product-grid">
+    <div class="product-card">
+      <div class="product-card-inner">
+        <img
+          class="product-card-img"
+          src="https://i.ibb.co/prRcJ6LN/image.jpg"
+          alt="kitchen glass storage jars for pantry organization"
+          loading="lazy"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+        />
+        <div class="product-card-img-placeholder" style="display:none;">📸 Product Image</div>
+        <div class="product-card-body">
+          <div class="product-card-name">Kitchen Glass Storage Jars</div>
+          <div class="product-card-stars">★★★★★ <span>5★</span></div>
+          <p class="product-card-desc">Airtight, stackable glass jars that make any pantry shelf look curated and beautiful. From $13.55.</p>
+          <a class="btn-shop" href="https://www.that-organized-home.com/products/glass-storage-jars" target="_blank" rel="noopener">Get it on That Organized Home</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <div class="product-card-inner">
+        <img
+          class="product-card-img"
+          src="https://i.ibb.co/PZw0670P/image.jpg"
+          alt="bamboo glass storage jar with wooden lid for aesthetic kitchen pantry"
+          loading="lazy"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+        />
+        <div class="product-card-img-placeholder" style="display:none;">📸 Product Image</div>
+        <div class="product-card-body">
+          <div class="product-card-name">Bamboo Glass Storage Jar</div>
+          <div class="product-card-stars">★★★★★ <span>5★</span></div>
+          <p class="product-card-desc">Airtight glass canisters with warm bamboo lids — the natural touch that makes a pantry look effortlessly styled.</p>
+          <a class="btn-shop" href="https://www.that-organized-home.com/products/wood-lid-glass-airtight-canister-kitchen-storage-bottles-jars-food-container-grains-tea-coffee-beans-grains-candy-jar-containers" target="_blank" rel="noopener">Get it on That Organized Home</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tip-box">
+    <strong>Tip:</strong> Label your canisters — even washi tape and a marker works beautifully. It saves time, reduces decision fatigue, and makes the whole system easy to maintain long-term.
+  </div>
+
+  <!-- ── 6. Clothes Organizer ────────────────────────────────── -->
+  <h3>6. Wardrobe Organizing That Changes Your Mornings</h3>
+
+  <p>Bedroom storage is one of those areas where small changes make a huge daily difference. I added a set of clothes organizers to my wardrobe and suddenly getting dressed in the morning actually became easy. No more pulling everything out to find one t-shirt. It works especially well in small wardrobes where every centimetre counts.</p>
+
+  <div class="product-card">
+    <div class="product-card-inner">
+      <img
+        class="product-card-img"
+        src="https://i.ibb.co/qL7VdFt0/image.jpg"
+        alt="effortless clothes organizer for small wardrobe bedroom organization"
+        loading="lazy"
+        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+      />
+      <div class="product-card-img-placeholder" style="display:none;">📸 Product Image</div>
+      <div class="product-card-body">
+        <div class="product-card-name">Effortless Clothes Organizer (5 &amp; 10 pcs)</div>
+        <div class="product-card-stars">★★★★★ <span>5★</span></div>
+        <p class="product-card-desc">Keeps folded clothes stacked neatly and visible. A wardrobe game-changer for small bedrooms and tight closet spaces.</p>
+        <a class="btn-shop" href="https://www.that-organized-home.com/products/effortless-clothes-organizer-5-10-piece-set" target="_blank" rel="noopener">Get it on That Organized Home</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider">✦ &nbsp; ✦ &nbsp; ✦</div>
+
+  <!-- ══════════════════════════════════════════════════════════ -->
+  <!-- SECTION 3: MULTI-FUNCTIONAL DECOR                         -->
+  <!-- ══════════════════════════════════════════════════════════ -->
+  <h2>Section 3: Multi-Functional Decor — Beautiful and Useful</h2>
+
+  <img
+    class="section-img"
+    src="https://res.cloudinary.com/dflpljtxo/image/upload/v1772617747/8_hfvupr.png"
+    alt="cozy home decor - multi-functional decorative storage in small living room"
+    loading="lazy"
+  />
+
+  <p>This is my favorite part. Once your storage is working, you get to make it look good too. The best small space organization isn't just functional — it's beautiful. These are the pieces that do both.</p>
+
+  <!-- ── 7. Wicker Tray ──────────────────────────────────────── -->
+  <h3>7. Woven Trays That Keep Surfaces Tidy</h3>
+
+  <p>A tray is one of those objects that sounds simple but changes everything. The moment you put a tray on a surface — a coffee table, a kitchen counter, a bathroom shelf — it creates a defined zone. Items inside the tray look intentional. The same items scattered around look like clutter.</p>
+
+  <p>I use trays everywhere now. A round wicker tray on my coffee table corrals the remote, a candle, and a small plant. One in the bathroom holds my skincare routine. One in the kitchen keeps oils and sauces near the stove.</p>
+
+  <div class="product-card">
+    <div class="product-card-inner">
+      <img
+        class="product-card-img"
+        src="https://i.ibb.co/hJKTtjq5/image.jpg"
+        alt="round wicker tray for decorative small space storage on coffee table"
+        loading="lazy"
+        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+      />
+      <div class="product-card-img-placeholder" style="display:none;">📸 Product Image</div>
+      <div class="product-card-body">
+        <div class="product-card-name">Round Wicker Tray</div>
+        <div class="product-card-stars">★★★★★ <span>5★</span></div>
+        <p class="product-card-desc">A natural wicker tray that adds warmth to any surface. Works beautifully on coffee tables, bathroom shelves, kitchen counters, and more.</p>
+        <a class="btn-shop" href="https://www.that-organized-home.com/products/round-wicker-tray" target="_blank" rel="noopener">Get it on That Organized Home</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="tip-box">
+    <strong>The tray rule:</strong> If it doesn't fit on the tray, it doesn't live on that surface. It sounds strict, but it becomes second nature — and your surfaces stay clear automatically.
+  </div>
+
+  <!-- ── 8. Throw Blanket ────────────────────────────────────── -->
+  <h3>8. A Throw Blanket That Earns Its Place</h3>
+
+  <p>A chunky knit throw blanket earns its place in a small home twice over. It's genuinely cozy — there's nothing better than pulling it over your lap on a cold evening. But it also solves a storage problem: a beautifully draped blanket on a sofa means you don't need a separate drawer or storage box for it.</p>
+
+  <p>In a small living room, a good throw adds texture and warmth to a plain sofa — doing the work that cushions do, in one simple piece.</p>
+
+  <div class="product-card">
+    <div class="product-card-inner">
+      <img
+        class="product-card-img"
+        src="https://i.ibb.co/zW1hfH69/image.jpg"
+        alt="chunky knit throw blanket as cozy home decor and storage solution"
+        loading="lazy"
+        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+      />
+      <div class="product-card-img-placeholder" style="display:none;">📸 Product Image</div>
+      <div class="product-card-body">
+        <div class="product-card-name">Chunky Knitted Throw Blanket</div>
+        <div class="product-card-stars">★★★★★ <span>5★</span></div>
+        <p class="product-card-desc">A luxurious chunky knit throw that photographs beautifully and lives out in the open — storage and decor rolled into one cozy piece. From $47.80.</p>
+        <a class="btn-shop" href="https://www.that-organized-home.com/products/chuky-knitted-throw-blanket" target="_blank" rel="noopener">Get it on That Organized Home</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── 9. Folding Hangers ──────────────────────────────────── -->
+  <h3>9. Folding Hangers That Double Your Wardrobe Space</h3>
+
+  <p>Wardrobes in small spaces are almost always the biggest pain point. Standard hangers take up so much lateral space, and a small rail fills up fast. Switching to magic folding hangers was one of the simplest changes I made — and one of the most effective. They cascade vertically, so you fit significantly more into the same rail space without crushing anything.</p>
+
+  <div class="product-card">
+    <div class="product-card-inner">
+      <img
+        class="product-card-img"
+        src="https://i.ibb.co/Rf96h6g/image.jpg"
+        alt="magic folding hangers to double wardrobe capacity in small bedroom"
+        loading="lazy"
+        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+      />
+      <div class="product-card-img-placeholder" style="display:none;">📸 Product Image</div>
+      <div class="product-card-body">
+        <div class="product-card-name">Magic Folding Hangers</div>
+        <div class="product-card-stars">★★★★★ <span>5★</span></div>
+        <p class="product-card-desc">Cascade vertically to double or triple your wardrobe capacity. A genuine upgrade for small closets and tight bedroom spaces. From $15.99.</p>
+        <a class="btn-shop" href="https://www.that-organized-home.com/products/magic-folding-hanger-1-3-5-7pcs" target="_blank" rel="noopener">Get it on That Organized Home</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider">✦ &nbsp; ✦ &nbsp; ✦</div>
+
+  <!-- ── SHOP NOTE ───────────────────────────────────────────── -->
+  <div class="shop-note">
+    <h3>📝 A Note for the Shop — Products Worth Adding</h3>
+    <p style="margin-top:10px; font-size:15px;">While writing this post, a few product types came up constantly in the small space organization niche but aren't currently in the shop. Adding these would strengthen all five planned blog posts significantly:</p>
+    <ul>
+      <li><strong>Woven storage baskets / rattan baskets</strong> — central to the 'decorative storage' category. This is the biggest gap.</li>
+      <li><strong>Over-door organizers</strong> — huge search volume, perfect for kitchens, bathrooms, and bedrooms.</li>
+      <li><strong>Floating wall shelves</strong> — mentioned in the content brief but not clearly visible in the shop navigation.</li>
+      <li><strong>Jar labels / chalkboard labels</strong> — low cost, pairs perfectly with the glass storage jars already in the shop.</li>
+    </ul>
+  </div>
+
+  <!-- ── FINAL THOUGHTS ─────────────────────────────────────── -->
+  <h2>Final Thoughts</h2>
+
+  <p>Small space organization isn't about perfection. It's about creating systems that feel easy to maintain — so the home stays calm without a huge effort every day.</p>
+
+  <p>The ideas in this post work because they're rooted in how people actually live. Vertical storage makes the most of what you have. Hidden storage clears visual noise. And multi-functional decor means every piece earns its place — looking good while it works hard.</p>
+
+  <p>Start with one area that frustrates you most. Pick one or two pieces from this list. See how it feels. In my experience, one small win always leads to another — and before long, the whole home starts to shift.</p>
+
+  <div class="save-box">
+    <p>📌 Save this post to your Pinterest boards and share it with someone who could use a little more calm at home.</p>
+  </div>
+
+</article>
+</body>
+</html>
